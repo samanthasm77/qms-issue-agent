@@ -37,7 +37,7 @@ This directory contains Jupyter notebooks for hands-on exercises with Azure AI F
 3. **Load the Data**
    - Upload the ISSUE files and a csv file with columns 
    ```csv
-   ISSUE_ID, ISSUE_CLASSIFICATION 
+   ISSUE_ID, ISSUE_CATEGORY 
    ```
    to the Azure Storage Account, `documents` container 
 
@@ -48,3 +48,4 @@ This directory contains Jupyter notebooks for hands-on exercises with Azure AI F
     ```bash
    azd down --purge
    ```
+
