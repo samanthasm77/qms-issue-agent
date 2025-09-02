@@ -26,7 +26,7 @@ param models = [
     format: 'OpenAI'
     version: '1'
     skuName: 'Standard'
-    capacity: 350
+    capacity: 1000
   }
 ]
 param aiSearchResourceId = ''
@@ -35,3 +35,4 @@ param azureCosmosDBAccountResourceId = ''
 param projectCapHost = 'caphostproj'
 param accountCapHost = 'caphostacc'
 param principalId = readEnvironmentVariable('AZURE_PRINCIPAL_ID', 'principalId')
+
