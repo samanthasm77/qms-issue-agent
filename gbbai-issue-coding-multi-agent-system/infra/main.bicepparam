@@ -12,7 +12,7 @@ param models = [
     format: 'OpenAI'
     version: '2024-11-20'
     skuName: 'GlobalStandard'
-    capacity: 450
+    capacity: 500
   }
   {
     name: 'gpt-4.1'
@@ -35,4 +35,5 @@ param azureCosmosDBAccountResourceId = ''
 param projectCapHost = 'caphostproj'
 param accountCapHost = 'caphostacc'
 param principalId = readEnvironmentVariable('AZURE_PRINCIPAL_ID', 'principalId')
+
 
